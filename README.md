@@ -17,23 +17,32 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3">
   <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Projeto-2026-344b40?style=flat-square">
   <img src="https://img.shields.io/badge/Versão-2.5.5-870c23?style=flat-square">
+  <img src="https://img.shields.io/badge/Status-Em%20utilização-344b40?style=flat-square">
+  <img src="https://img.shields.io/badge/Portfólio-Case%20de%20produto-76543b?style=flat-square">
 </p>
 
 ---
 
 ## Sobre o projeto
 
-**Ver-se em Versos** é uma aplicação web de amigo oculto literário que integra storytelling, gamificação, design emocional e memória afetiva.
+**Ver-se em Versos** é uma aplicação web de amigo oculto literário que integra tecnologia, storytelling, gamificação, design emocional e memória afetiva.
 
 O projeto nasceu de uma tradição entre amigos que, mesmo vivendo em diferentes regiões do Brasil, encontraram na literatura uma maneira de permanecer conectados.
 
 Mais do que organizar uma troca de presentes, a aplicação propõe uma experiência digital imersiva, construída a partir de uma história compartilhada.
 
+Este repositório apresenta o projeto como um case de desenvolvimento de produto digital, documentando sua origem, concepção, funcionalidades, arquitetura, identidade visual e percepção dos usuários.
+
 ## Sumário
 
 - [A origem](#a-origem)
 - [O desafio](#o-desafio)
+- [A jornada dos participantes](#a-jornada-dos-participantes)
 - [A solução](#a-solução)
 - [Funcionalidades](#funcionalidades)
 - [Galeria da aplicação](#galeria-da-aplicação)
@@ -42,10 +51,10 @@ Mais do que organizar uma troca de presentes, a aplicação propõe uma experiê
 - [Percepção dos usuários](#percepção-dos-usuários)
 - [Tecnologias utilizadas](#tecnologias-utilizadas)
 - [Arquitetura](#arquitetura)
+- [Decisões de desenvolvimento](#decisões-de-desenvolvimento)
 - [Competências exploradas](#competências-exploradas)
 - [Aprendizados](#aprendizados)
-- [Privacidade e publicação](#privacidade-e-publicação)
-- [Status do projeto](#status-do-projeto)
+- [Privacidade e código-fonte](#privacidade-e-código-fonte)
 - [Autor](#autor)
 
 ---
@@ -54,7 +63,7 @@ Mais do que organizar uma troca de presentes, a aplicação propõe uma experiê
 
 Durante três anos, entre 2013 e 2015, estudamos e vivemos juntos na Escola Sesc de Ensino Médio, uma instituição com regime de internato que reuniu estudantes de diferentes regiões do Brasil.
 
-Compartilhamos descobertas, desafios, experiências, projetos e histórias que marcaram profundamente nossas vidas.
+Compartilhamos descobertas, desafios, experiências e histórias que marcaram profundamente nossas vidas.
 
 Após a conclusão do ensino médio, muitos retornaram aos seus estados de origem. A distância geográfica passou a fazer parte da nossa realidade, mas a amizade permaneceu.
 
@@ -77,6 +86,28 @@ O desafio não consistia apenas em organizar informações ou automatizar proces
 Era necessário construir uma experiência capaz de despertar sentimentos de nostalgia, conforto, reconhecimento e pertencimento.
 
 A proposta foi utilizar a tecnologia como instrumento de aproximação humana, respeitando a identidade e as particularidades de uma comunidade já existente.
+
+## A jornada dos participantes
+
+A tradição envolve diferentes etapas, desde a organização do sorteio até o encontro virtual de encerramento.
+
+```mermaid
+flowchart TD
+    A[Organização do amigo oculto] --> B[Sorteio dos participantes]
+    B --> C[Compartilhamento dos desejos literários]
+    C --> D[Consulta aos desejos e dados do presenteado]
+    D --> E[Compra e envio dos livros]
+    E --> F[Recebimento dos presentes]
+    F --> G{Todos receberam?}
+    G -->|Não| H[Aguardar os demais participantes]
+    H --> F
+    G -->|Sim| I[Encontro virtual]
+    I --> J[Revelação coletiva]
+```
+
+O aplicativo atua como uma camada de interação e organização ao longo dessa jornada, incorporando experiências narrativas, correspondências e elementos de gamificação.
+
+A compra, o envio e o recebimento dos livros acontecem fora da aplicação, mantendo a dimensão física e afetiva da tradição.
 
 ## A solução
 
@@ -227,6 +258,8 @@ A linguagem visual foi inspirada na materialidade dos livros, nos álbuns de ret
 - Transições e animações.
 - Controles de ambientação sonora.
 
+A composição visual busca estabelecer uma relação entre o universo literário, a nostalgia e a ludicidade.
+
 ---
 
 ## Percepção dos usuários
@@ -237,7 +270,9 @@ Os primeiros acessos ao aplicativo foram acompanhados por manifestações espont
 
 Alguns participantes relataram reações emocionais antes mesmo de explorar todas as funcionalidades.
 
-Os relatos iniciais permitiram identificar cinco dimensões de valor percebido.
+A música, os elementos narrativos e os detalhes personalizados foram aspectos reconhecidos nos primeiros relatos.
+
+### Dimensões de valor percebido
 
 | Dimensão | Percepção observada |
 | --- | --- |
@@ -246,14 +281,17 @@ Os relatos iniciais permitiram identificar cinco dimensões de valor percebido.
 | Imersão narrativa | Sensação de participar de uma história, e não apenas de utilizar um sistema. |
 | Nostalgia | Reconexão com lembranças e experiências do período escolar. |
 | Pertencimento | Reconhecimento da história coletiva nos detalhes da aplicação. |
+| Valor simbólico | Percepção do aplicativo como uma forma de preservar memórias compartilhadas. |
 
 ### Validação qualitativa
 
 Os feedbacks iniciais sugerem que a aplicação foi percebida não apenas como uma ferramenta de organização do amigo oculto, mas também como uma forma de preservar memórias coletivas.
 
-A resposta emocional dos participantes constitui uma evidência qualitativa relevante em relação à proposta original do projeto.
+A primeira resposta de alguns usuários não esteve relacionada à eficiência do sistema ou às suas funcionalidades, mas aos sentimentos despertados pela experiência.
 
-Esses relatos não representam uma pesquisa quantitativa de satisfação, uma avaliação formal de usabilidade ou uma mensuração de impacto.
+Essa percepção constitui uma evidência qualitativa relevante em relação à proposta original do projeto.
+
+Os relatos foram coletados espontaneamente durante os primeiros acessos e não representam uma pesquisa quantitativa de satisfação, uma avaliação formal de usabilidade ou uma mensuração de impacto.
 
 ---
 
@@ -300,30 +338,35 @@ O Google Sheets é utilizado para armazenar e organizar os registros da aplicaç
 
 O Google Drive é utilizado para gerenciar recursos multimídia.
 
-### Organização prevista do repositório
+## Decisões de desenvolvimento
 
-```text
-ver-se-em-versos/
-│
-├── README.md
-│
-├── screenshots/
-│   ├── README.md
-│   ├── 01-capa.png
-│   ├── 02-prologo.png
-│   ├── 03-biblioteca.png
-│   ├── 04-personagem.png
-│   └── 05-correspondencias.png
-│
-├── docs/
-│   ├── arquitetura.md
-│   └── experiencia-do-usuario.md
-│
-├── Code.gs
-└── Index.html
-```
+### Arquitetura de baixo custo
 
-Os arquivos de código e a documentação técnica complementar serão disponibilizados após a preparação da versão pública.
+Utilização dos serviços do ecossistema Google para viabilizar uma aplicação web adequada à escala e às necessidades do projeto.
+
+### Personalização contextual
+
+Desenvolvimento de uma experiência específica para uma comunidade, considerando suas referências, identidade e trajetória compartilhada.
+
+### Navegação narrativa
+
+Substituição de uma estrutura convencional de menus por capítulos e marcadores de páginas.
+
+### Controle dos registros
+
+Implementação de regras para evitar registros duplicados, impedir que um participante registre a si mesmo como presenteado e controlar a disponibilização da revelação coletiva.
+
+### Carregamento de recursos
+
+Utilização de estratégias de carregamento sob demanda e armazenamento temporário de imagens na interface.
+
+### Responsividade
+
+Adaptação dos elementos visuais e da navegação a diferentes dimensões de tela.
+
+### Ambientação sonora
+
+Incorporação de controles de reprodução e volume, permitindo que os participantes personalizem a experiência musical.
 
 ---
 
@@ -367,46 +410,42 @@ O desenvolvimento deste projeto permitiu explorar como soluções digitais podem
 
 A experiência reforçou a importância de compreender o contexto dos usuários, suas referências, suas histórias e suas necessidades antes de desenvolver uma solução tecnológica.
 
+Também demonstrou como elementos aparentemente simples, como uma trilha sonora, uma escolha tipográfica ou uma metáfora visual, podem contribuir para a percepção de uma experiência digital.
+
 A tecnologia, nesse contexto, não é o objetivo final, mas um instrumento para preservar vínculos, estimular interações e atribuir novos significados a uma tradição existente.
 
-## Possibilidades futuras
+## Privacidade e código-fonte
 
-- Desenvolvimento de uma versão demonstrativa com dados fictícios.
-- Aprimoramento da autenticação e das permissões.
-- Personalização para diferentes grupos e comunidades.
-- Configuração de novas edições do amigo oculto.
-- Registro histórico das edições anteriores.
-- Aprimoramento da acessibilidade.
-- Avaliação estruturada da experiência dos usuários.
-- Ampliação dos recursos de gamificação.
+A aplicação original foi desenvolvida para um grupo privado de participantes e contém elementos personalizados, informações pessoais e referências à história coletiva.
 
-## Privacidade e publicação
+Por esse motivo, o código-fonte e o ambiente de produção são mantidos privados.
 
-A aplicação original foi desenvolvida para um grupo privado de participantes.
+Este repositório possui finalidade exclusivamente documental e de portfólio, apresentando:
 
-Este repositório tem finalidade de documentação e portfólio.
+- O contexto e a concepção do projeto.
+- As funcionalidades desenvolvidas.
+- A identidade visual.
+- As decisões de design.
+- A arquitetura tecnológica.
+- A experiência dos participantes.
+- Os aprendizados do desenvolvimento.
 
-A versão pública deverá preservar a privacidade dos participantes, evitando a exposição de credenciais, endereços, informações pessoais, identificadores de serviços privados e recursos de uso restrito.
+A documentação pública não constitui uma distribuição do software nem uma versão de código aberto.
 
-Imagens e depoimentos identificáveis devem ser divulgados somente mediante autorização.
-
-A versão demonstrativa do código está em preparação.
+A divulgação de imagens e depoimentos identificáveis está condicionada à autorização dos respectivos participantes.
 
 ## Status do projeto
 
 - [x] Concepção da proposta.
 - [x] Desenvolvimento da identidade visual.
-- [x] Desenvolvimento da aplicação original.
+- [x] Desenvolvimento da aplicação.
 - [x] Implementação das funcionalidades.
 - [x] Utilização em contexto real.
 - [x] Coleta de feedbacks iniciais.
-- [x] Criação do repositório.
-- [x] Documentação inicial.
+- [x] Documentação do projeto.
 - [x] Organização da galeria visual.
-- [ ] Preparação da versão pública do código.
-- [ ] Documentação técnica complementar.
-- [ ] Revisão de privacidade e segurança.
-- [ ] Publicação da versão demonstrativa.
+
+**Aplicação de uso privado, desenvolvida em 2026.**
 
 ---
 
